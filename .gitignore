@@ -1,0 +1,6 @@
+.env
+build
+node_modules
+dist
+.env.test
+db/*.db
